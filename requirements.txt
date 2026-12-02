@@ -1,0 +1,9 @@
+torch
+torchvision
+deepface
+ultralytics
+opencv-python
+numpy
+matplotlib
+tqdm
+pillow

@@ -1,0 +1,8 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+LFW_faces_dataset/
+LFW_faces_dataset_cropped/
+*.pth
+*.pt
+images/
